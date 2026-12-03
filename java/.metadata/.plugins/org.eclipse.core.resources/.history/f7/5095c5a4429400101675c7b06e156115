@@ -1,0 +1,26 @@
+package PackageFirstAutomation;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class ClassFirstAutomation {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		System.setProperty("webdriver.chrome.driver", "E:\\TechMasters\\Selenium Class\\Selenium Web Driver\\Google Chrome\\chromedriver-win64\\chromedriver.exe");
+		WebDriver driver= new ChromeDriver();
+		
+		//System.setProperty("webdriver.gecko.driver", "E:\\karthik\\Seleniumclass\\WebDriver\\Mozilla\\geckodriver.exe");
+		//WebDriver driver= new FirefoxDriver();
+		driver.get("https://testyou.in/Login.aspx");
+		driver.findElement(By.id("ctl00_CPHContainer_txtUserLogin")).sendKeys("karthik321");
+		driver.findElement(By.name("ctl00$CPHContainer$txtPassword")).sendKeys("karthik123");
+//		driver.findElement(By.className("")).sendKeys("karthik");
+		driver.findElement(By.name("Login")).click();
+//		driver.findElement(By.linkText("Login")).click();
+//		driver.findElement(By.partialLinkText("")).click();
+	}
+
+}
